@@ -9,7 +9,7 @@ PC 화면을 영상으로 보내지 않고, 휴대폰에 맞는 화면으로 새
 
 ![경기, 전술, 영입 화면](img/post-main.png)
 
-**[내려받기](https://github.com/sweat7777-prog/fm-companion/releases/tag/v0.5.0)**
+**[내려받기](https://github.com/sweat7777-prog/fm-companion/releases/tag/v0.5.1)**
 
 ## 필요한 것
 
@@ -21,7 +21,7 @@ PC 화면을 영상으로 보내지 않고, 휴대폰에 맞는 화면으로 새
 ## 설치
 
 1. **BepInEx가 없는 사람만:** `BepInEx-791-for-FM27.zip`을 받아 안의 설명대로 FM27 폴더에 복사합니다. FM27 플러그인을 쓰고 있다면 대부분 이미 있습니다.
-2. `FMCompanion-0.5.0.zip`을 받아 압축을 모두 풉니다.
+2. `FMCompanion-0.5.1.zip`을 받아 압축을 모두 풉니다.
 3. FM을 끄고 `install.cmd`를 실행합니다.
 4. FM을 켭니다. Windows가 네트워크 허용을 물으면 허용합니다.
 5. PC 브라우저에 뜬 QR을 같은 Wi-Fi의 휴대폰 카메라로 찍습니다.
