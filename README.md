@@ -9,7 +9,7 @@ PC 화면을 영상으로 보내지 않고, 휴대폰에 맞는 화면으로 새
 
 ![경기, 전술, 영입 화면](img/post-main.png)
 
-**[내려받기](https://github.com/sweat7777-prog/fm-companion/releases/tag/v0.5.3)**
+**[내려받기](https://github.com/sweat7777-prog/fm-companion/releases/tag/v0.5.4)**
 
 ## 필요한 것
 
@@ -35,7 +35,7 @@ FM에서 중요한 게임을 다른 이름으로 한 번 더 저장하고 FM을 
 
 ### 3. 받아서 압축 풀기
 
-[내려받는 페이지](https://github.com/sweat7777-prog/fm-companion/releases/tag/v0.5.3)
+[내려받는 페이지](https://github.com/sweat7777-prog/fm-companion/releases/tag/v0.5.4)
 
 ![3. 받아서 압축 풀기](img/step-3.png)
 
@@ -82,7 +82,7 @@ BepInEx를 처음 쓰면 **몇 분 걸리고 인터넷이 필요합니다.** 검
 
 ## 그다음
 
-이후에는 FM을 켜고 끌 때 함께 켜지고 꺼집니다.
+이후에는 FM을 켜고 끌 때 함께 켜지고 꺼집니다. 켤 때마다 PC에 QR 화면이 열리는데, 이미 연결했다면 닫아도 됩니다.
 업데이트할 때는 새 zip을 받아 압축을 풀고, FM을 끈 뒤 `install.cmd`를 다시 실행하면 됩니다.
 공유기 포트는 열지 마세요. 통신이 암호화되지 않은 채 인터넷에 드러납니다.
 
