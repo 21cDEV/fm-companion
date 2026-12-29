@@ -9,7 +9,7 @@ PC 화면을 영상으로 보내지 않고, 휴대폰에 맞는 화면으로 새
 
 ![경기, 전술, 영입 화면](img/post-main.png)
 
-**[내려받기](https://github.com/sweat7777-prog/fm-companion/releases/tag/v0.5.4)**
+**[내려받기](https://github.com/sweat7777-prog/fm-companion/releases/tag/v0.5.5)**
 
 ## 필요한 것
 
@@ -35,7 +35,7 @@ FM에서 중요한 게임을 다른 이름으로 한 번 더 저장하고 FM을 
 
 ### 3. 받아서 압축 풀기
 
-[내려받는 페이지](https://github.com/sweat7777-prog/fm-companion/releases/tag/v0.5.4)
+[내려받는 페이지](https://github.com/sweat7777-prog/fm-companion/releases/tag/v0.5.5)
 
 ![3. 받아서 압축 풀기](img/step-3.png)
 
